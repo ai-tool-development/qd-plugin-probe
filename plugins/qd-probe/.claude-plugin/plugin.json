@@ -1,0 +1,5 @@
+{
+  "name": "qd-probe",
+  "description": "Reports which version of a plugin skill's script ran, where it ran, and whether it reached the connected folder.",
+  "author": { "name": "ai-tool-development" }
+}

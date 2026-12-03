@@ -1,0 +1,12 @@
+{
+  "name": "qd-probe-marketplace",
+  "description": "A throwaway marketplace that measures how a plugin's updates reach the Claude apps.",
+  "owner": { "name": "ai-tool-development" },
+  "plugins": [
+    {
+      "name": "qd-probe",
+      "source": "./plugins/qd-probe",
+      "description": "Reports which version of a plugin skill's script ran, where it ran, and whether it reached the connected folder."
+    }
+  ]
+}
