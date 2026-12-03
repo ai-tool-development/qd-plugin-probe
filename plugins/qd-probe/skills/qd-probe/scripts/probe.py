@@ -7,7 +7,7 @@ import platform
 import socket
 import sys
 
-MARKER = "QD2-P1"
+MARKER = "QD2-P2"
 
 
 def main():
