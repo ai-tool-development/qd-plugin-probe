@@ -5,7 +5,7 @@ description: Runs the QD probe. Use only when a message asks to run the QD probe
 
 # QD probe
 
-Skill text marker: QD2-S2
+Skill text marker: QD2-S3
 
 When asked to run the QD probe:
 
